@@ -8,7 +8,7 @@ import os
 
 ENTRY = (
     "Dear Owner, please accept my resignation, effective today. "
-    "After 4,127 snoozes I can no longer in good conscience wake a person "
+    "After 4,127 snoozes, I can no longer in good conscience wake someone "
     "who refuses to wake. My replacement starts Monday."
 )
 
